@@ -1,0 +1,25 @@
+{
+  "name": "study-room-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.1.0",
+    "axios": "^1.6.2",
+    "echarts": "^6.0.0",
+    "element-plus": "^2.4.4",
+    "pinia": "^2.1.7",
+    "qrcode": "^1.5.4",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^5.0.9",
+    "sass": "^1.69.5",
+    "sass-loader": "^13.3.2"
+  }
+}
